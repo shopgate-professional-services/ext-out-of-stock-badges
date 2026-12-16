@@ -93,6 +93,10 @@ No automated tests are present. If you add tests, use the org setup
   `productListType === 'cart'` — the theme's cart page wraps its items in
   `ProductListTypeProvider type="cart"`. Removing that check would make
   out-of-stock badges appear on cart thumbnails.
+- The gallery thumbnails of the PDP (PWA 7.35+) use the same portal and product list entry as the
+  main image, so they are recognized only by the theme class `theme__product__media-thumbnails`.
+  `components/Badge` hides the badge there and sets both wrappers to `display: contents`, which
+  also keeps the thumbnails from being grayed out.
 - Badge size scales with the image width (thumbnails are 80–120 px in favorites,
   much wider on the PDP): font size uses container query units (`cqw`) with a
   `@supports` fallback, and long words may wrap. `containerType` sits on the

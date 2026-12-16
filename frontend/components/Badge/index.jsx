@@ -3,12 +3,20 @@ import PropTypes from 'prop-types';
 import { makeStyles } from '@shopgate/engage/styles';
 import config from '../../config.json';
 
+const IN_GALLERY_THUMBNAILS = '.theme__product__media-thumbnails &';
+
 const useStyles = makeStyles()({
   wrapper: {
     position: 'relative',
+    [IN_GALLERY_THUMBNAILS]: {
+      display: 'contents',
+    },
   },
   image: {
     opacity: 0.5,
+    [IN_GALLERY_THUMBNAILS]: {
+      display: 'contents',
+    },
   },
   overlay: {
     position: 'absolute',
@@ -22,6 +30,9 @@ const useStyles = makeStyles()({
     justifyContent: 'center',
     pointerEvents: 'none',
     containerType: 'inline-size',
+    [IN_GALLERY_THUMBNAILS]: {
+      display: 'none',
+    },
   },
   badge: {
     maxWidth: '90%',
