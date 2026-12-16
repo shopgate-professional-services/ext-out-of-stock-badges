@@ -1,6 +1,6 @@
 {
   "name": "@shopgate-project/out-of-stock-badges",
-  "version": "1.1.1-beta.1",
+  "version": "1.1.1",
   "description": "Extension will allow a user to display a out of stock badge on a product image.",
   "license": "Apache-2.0",
   "scripts": {
